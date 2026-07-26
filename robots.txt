@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bostic2016-wq.github.io/kevin-bostic-v2/sitemap.xml
